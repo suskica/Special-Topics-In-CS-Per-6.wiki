@@ -12,4 +12,6 @@ Right click anywhere on the zip, and select Extract All. Once prompted hit extra
 
 Open Surge.exe
 
-Game: To control the car players can use the arrow keys or WASD. There will be obstacles that will try to worsen your time. Complete 3 laps to finish the course. Test yourself and see if you can beat the AI before they finish! Use Escape key to access the pause menu, allowing you to customize the car or reset the level.
+Game: To control the car players can use the arrow keys or WASD. Complete 3 laps to finish the course. Test yourself and see if you can beat the AI before they finish! Use Escape key to access the pause menu, allowing you to customize the car, reset the level, give feedback, or return to the main menu.
+
+PRO TIP: THE GAME IS MEANT TO BE CHALLENGING SO YOU WILL NOT BE ABLE TO JUST ZOOM THROUGH THE COURSE.
