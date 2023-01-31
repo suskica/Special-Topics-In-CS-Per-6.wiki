@@ -6,7 +6,7 @@ How to download game:
 
 Go to the Code section of our repository. Click on the section labeled Full Release 1/30 located on the right side of the page.
 
-Underneath Assets you will see file labeled Surge.zip. Click on that to download the file. Once the file is downloaded, open it.
+Underneath Assets you will see file labeled SurgeFinal.zip. Click on that to download the file. Once the file is downloaded, open it.
 
 Right click anywhere on the zip, and select Extract All. Once prompted hit extract.
 
